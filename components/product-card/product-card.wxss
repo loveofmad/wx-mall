@@ -1,0 +1,8 @@
+.product-card{width:100%;background:var(--color-surface);border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-sm);margin-bottom:var(--space-lg);transition:transform 0.2s}
+.product-card:active{transform:scale(0.98)}
+.card-img{width:100%;height:400rpx;background:var(--color-tag-bg);display:block}
+.card-body{padding:var(--space-lg)}
+.card-name{font-size:var(--font-xl);font-weight:700;display:block;margin-bottom:var(--space-sm);color:var(--color-text);line-height:1.4}
+.card-footer{display:flex;justify-content:space-between;align-items:center}
+.card-price{color:var(--color-accent);font-size:var(--font-2xl);font-weight:700}
+.card-sales{font-size:var(--font-xs);color:var(--color-text-muted)}

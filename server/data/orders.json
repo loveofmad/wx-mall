@@ -1,0 +1,66 @@
+[
+  {
+    "id": 2001,
+    "orderId": "ORD20240607001",
+    "userId": 1,
+    "userName": "小明",
+    "status": "pending_pay",
+    "items": [
+      {
+        "productId": 1001,
+        "name": "简约纯棉T恤",
+        "price": 79.9,
+        "count": 2,
+        "image": "https://picsum.photos/seed/p1/400/400"
+      }
+    ],
+    "totalPrice": 159.8,
+    "totalCount": 2,
+    "address": {
+      "name": "张三",
+      "phone": "138****8888",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "南山区",
+      "detail": "科技园XX栋XX号"
+    },
+    "remark": "",
+    "createTime": 1780842991082,
+    "payTime": null,
+    "shipTime": null,
+    "receiveTime": null,
+    "store": "优选商城"
+  },
+  {
+    "id": 2002,
+    "orderId": "ORD20240607002",
+    "userId": 1,
+    "userName": "小明",
+    "status": "pending_ship",
+    "items": [
+      {
+        "productId": 1002,
+        "name": "蓝牙无线耳机",
+        "price": 199,
+        "count": 1,
+        "image": "https://picsum.photos/seed/p2/400/400"
+      }
+    ],
+    "totalPrice": 199,
+    "totalCount": 1,
+    "address": {
+      "name": "张三",
+      "phone": "138****8888",
+      "province": "广东省",
+      "city": "深圳市",
+      "district": "南山区",
+      "detail": "科技园XX栋XX号"
+    },
+    "remark": "",
+    "createTime": 1780760191082,
+    "payTime": 1780803391082,
+    "shipTime": null,
+    "receiveTime": null,
+    "store": "优选商城"
+  }
+]

@@ -1,0 +1,64 @@
+[
+  {
+    "id": 1,
+    "name": "推荐",
+    "icon": "/images/categories/tuijian.png",
+    "sortOrder": 0
+  },
+  {
+    "name": "宇宙",
+    "icon": "",
+    "sortOrder": 0,
+    "id": 9,
+    "createTime": 1780894296067
+  },
+  {
+    "id": 2,
+    "name": "服装",
+    "icon": "/images/categories/fuzhuang.png",
+    "sortOrder": 1
+  },
+  {
+    "id": 3,
+    "name": "数码",
+    "icon": "/images/categories/shuma.png",
+    "sortOrder": 2
+  },
+  {
+    "id": 4,
+    "name": "美妆",
+    "icon": "/images/categories/meizhuang.png",
+    "sortOrder": 3
+  },
+  {
+    "id": 5,
+    "name": "运动",
+    "icon": "/images/categories/yundong.png",
+    "sortOrder": 4
+  },
+  {
+    "id": 6,
+    "name": "家居",
+    "icon": "/images/categories/jiaju.png",
+    "sortOrder": 5
+  },
+  {
+    "id": 7,
+    "name": "箱包",
+    "icon": "/images/categories/xiangbao.png",
+    "sortOrder": 6
+  },
+  {
+    "id": 8,
+    "name": "食品",
+    "icon": "/images/categories/shipin.png",
+    "sortOrder": 7
+  },
+  {
+    "name": "烦得很地方",
+    "icon": "",
+    "sortOrder": 0,
+    "id": 10,
+    "createTime": 1780899502562
+  }
+]

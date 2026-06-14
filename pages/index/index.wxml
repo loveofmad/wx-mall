@@ -1,0 +1,72 @@
+<view class="page">
+  <!-- 顶栏 -->
+  <view class="top-bar">
+    <text class="app-title">优选</text>
+    <view class="top-search" bind:tap="goSearch">
+      <text class="top-search-icon">🔍</text>
+      <text class="top-search-text">搜索好物</text>
+    </view>
+  </view>
+
+  <!-- Banner -->
+  <swiper class="banner" indicator-dots="{{true}}" autoplay="{{true}}" interval="{{3000}}" circular="{{true}}" indicator-active-color="#c46a5a" indicator-color="rgba(255,255,255,0.3)">
+    <swiper-item wx:for="{{banners}}" wx:key="id">
+      <image src="{{item.imageUrl}}" class="banner-img" mode="aspectFill"/>
+    </swiper-item>
+  </swiper>
+
+  <!-- 分类 -->
+  <scroll-view class="tag-scroll" scroll-x="true" show-scrollbar="{{false}}">
+    <view class="tag-chip" wx:for="{{categories}}" wx:key="id" data-cat="{{item.name}}" bind:tap="goCategory">
+      <image src="{{item.icon}}" class="cat-icon"/>
+      <text class="cat-name">{{item.name}}</text>
+    </view>
+  </scroll-view>
+
+  <!-- 热卖推荐 -->
+  <view class="section">
+    <view class="section-head">
+      <text class="section-title">热卖推荐</text>
+      <text class="section-more" bind:tap="goCategory">全部</text>
+    </view>
+    <scroll-view class="product-scroll" scroll-x="true" show-scrollbar="{{false}}">
+      <view class="scroll-card" wx:for="{{hotProducts}}" wx:key="id" data-id="{{item.id}}" bind:tap="goProduct">
+        <image src="{{item.images[0]}}" class="scroll-img" mode="aspectFill"/>
+        <view class="scroll-body">
+          <text class="scroll-name">{{item.name}}</text>
+          <text class="scroll-price">¥{{item.price}} <text class="scroll-original">¥{{item.originalPrice}}</text></text>
+        </view>
+      </view>
+    </scroll-view>
+  </view>
+
+  <view class="divider"></view>
+
+  <!-- 精选推荐 -->
+  <view class="section">
+    <view class="section-head">
+      <text class="section-title">精选推荐</text>
+      <text class="section-more">为你精选 {{recommendProducts.length}} 件好物</text>
+    </view>
+  </view>
+
+  <view class="feed-list">
+    <view class="feed-card" wx:for="{{recommendProducts}}" wx:key="id" data-id="{{item.id}}" bind:tap="goProduct">
+      <image src="{{item.images[0]}}" class="feed-img" mode="aspectFill"/>
+      <view class="feed-body">
+        <view class="feed-top">
+          <text class="feed-name">{{item.name}}</text>
+          <view class="feed-tags">
+            <text class="feed-tag" wx:for="{{item.tags}}" wx:key="*this">{{item}}</text>
+          </view>
+        </view>
+        <text class="feed-desc">{{item.desc}}</text>
+        <view class="feed-bottom">
+          <text class="feed-price">¥{{item.price}}</text>
+          <text class="feed-sales">已售 {{item.sales}} 件</text>
+          <text class="feed-rating">★ {{item.rating}}</text>
+        </view>
+      </view>
+    </view>
+  </view>
+</view>

@@ -1,0 +1,57 @@
+<view class="page">
+  <view class="user-profile">
+    <view class="avatar-wrap">
+      <image wx:if="{{avatarUrl}}" src="{{avatarUrl}}" class="avatar" />
+      <image wx:else src="../../images/avatar-placeholder.png" class="avatar" />
+    </view>
+    <view class="user-meta">
+      <button wx:if="{{!hasLogin}}" open-type="getUserInfo" bindgetuserinfo="onGetUserInfo" class="login-btn" plain="true">登录 / 注册</button>
+      <text wx:else class="nickname">{{nickName}}</text>
+    </view>
+  </view>
+  <view class="stats-bar">
+    <view class="stat-item" bind:tap="viewOrders">
+      <text class="stat-num">{{stats.pendingPay}}</text>
+      <text class="stat-label">待付款</text>
+    </view>
+    <view class="stat-item" bind:tap="viewOrders">
+      <text class="stat-num">{{stats.pendingShip}}</text>
+      <text class="stat-label">待发货</text>
+    </view>
+    <view class="stat-item" bind:tap="viewOrders">
+      <text class="stat-num">{{stats.shipped}}</text>
+      <text class="stat-label">待收货</text>
+    </view>
+    <view class="stat-item" bind:tap="viewOrders">
+      <text class="stat-num">{{stats.completed}}</text>
+      <text class="stat-label">待评价</text>
+    </view>
+  </view>
+  <view class="menu-card">
+    <view class="menu-item" bind:tap="viewOrders">
+      <text class="menu-icon">📋</text>
+      <text class="menu-text">我的订单</text>
+      <text class="menu-arrow">></text>
+    </view>
+    <view class="menu-item" bind:tap="gotoFavorites">
+      <text class="menu-icon">🤍</text>
+      <text class="menu-text">我的收藏</text>
+      <text class="menu-arrow">></text>
+    </view>
+    <view class="menu-item" bind:tap="gotoCoupons">
+      <text class="menu-icon">🎫</text>
+      <text class="menu-text">我的优惠券</text>
+      <text class="menu-arrow">></text>
+    </view>
+    <view class="menu-item" bind:tap="gotoAddress">
+      <text class="menu-icon">📍</text>
+      <text class="menu-text">收货地址</text>
+      <text class="menu-arrow">></text>
+    </view>
+    <view class="menu-item" bind:tap="gotoAbout">
+      <text class="menu-icon">ℹ️</text>
+      <text class="menu-text">关于我们</text>
+      <text class="menu-arrow">></text>
+    </view>
+  </view>
+</view>

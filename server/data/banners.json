@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "name": "新品上市",
+    "imageUrl": "https://picsum.photos/seed/b1/1200/400",
+    "linkUrl": "",
+    "sortOrder": 0,
+    "status": "on",
+    "createTime": 1780846591082
+  }
+]

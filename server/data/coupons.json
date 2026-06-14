@@ -1,0 +1,15 @@
+[
+  {
+    "id": 1,
+    "name": "新人专享券",
+    "type": "cash",
+    "discount": 10,
+    "minAmount": 50,
+    "totalCount": 1000,
+    "usedCount": 128,
+    "startTime": 1780846591082,
+    "endTime": 1783438591082,
+    "status": "on",
+    "createTime": 1780846591082
+  }
+]

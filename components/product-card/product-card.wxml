@@ -1,0 +1,1 @@
+<view class="product-card" data-id="{{product.id}}" bind:tap="goDetail"><image src="{{product.images[0]}}" class="card-img" mode="aspectFill"/><view class="card-body"><text class="card-name">{{product.name}}</text><view class="card-footer"><text class="card-price">¥{{product.price}}</text><text class="card-sales">{{product.sales}}件</text></view></view></view>

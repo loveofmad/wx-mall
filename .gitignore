@@ -1,0 +1,28 @@
+# Dependencies
+node_modules/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# WeChat DevTools
+project.private.config.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Backups
+wx-mall-backup-*/
+
+# Temporary files
+test_py.txt
+fix_log.txt
+
+# Environment
+.env
+.env.local

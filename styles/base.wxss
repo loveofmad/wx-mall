@@ -1,0 +1,178 @@
+
+/* ========================================
+   优选商城 - 设计系统 v2.0
+   风格: 安静奢华 · 现代极简
+   ======================================== */
+
+/* CSS 变量 */
+page {
+  --color-bg: #f7f6f3;
+  --color-surface: #ffffff;
+  --color-primary: #2a2a2a;
+  --color-accent: #c46a5a;
+  --color-accent-light: #f0e4e1;
+  --color-border: #e8e4df;
+  --color-text: #1a1a1a;
+  --color-text-secondary: #8a8682;
+  --color-text-muted: #b5b0ab;
+  --color-tag-bg: #f0edeb;
+  --color-success: #5a8f7b;
+  --color-warning: #d4a857;
+  --color-white: #ffffff;
+  --color-overlay: rgba(0,0,0,0.35);
+  --radius-sm: 8rpx;
+  --radius-md: 12rpx;
+  --radius-lg: 20rpx;
+  --radius-xl: 28rpx;
+  --shadow-sm: 0 2rpx 8rpx rgba(0,0,0,0.04);
+  --shadow-md: 0 4rpx 20rpx rgba(0,0,0,0.06);
+  --shadow-lg: 0 8rpx 40rpx rgba(0,0,0,0.08);
+  --space-xs: 8rpx;
+  --space-sm: 12rpx;
+  --space-md: 16rpx;
+  --space-lg: 24rpx;
+  --space-xl: 32rpx;
+  --space-2xl: 48rpx;
+  --font-xs: 22rpx;
+  --font-sm: 24rpx;
+  --font-md: 26rpx;
+  --font-lg: 28rpx;
+  --font-xl: 32rpx;
+  --font-2xl: 36rpx;
+  --font-3xl: 44rpx;
+  background-color: var(--color-bg);
+  font-size: var(--font-lg);
+  color: var(--color-text);
+  font-family: -apple-system, BlinkMacSystemFont, 'Helvetica Neue', sans-serif;
+  box-sizing: border-box;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 页面容器 */
+.page {
+  min-height: 100vh;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+/* 卡片 - 极简风格 */
+.card {
+  background: var(--color-surface);
+  border-radius: var(--radius-lg);
+  padding: var(--space-lg);
+  margin-bottom: var(--space-md);
+  box-shadow: var(--shadow-sm);
+}
+
+/* 价格展示 */
+.price { color: var(--color-accent); font-weight: 600; }
+.price-lg { font-size: var(--font-3xl); color: var(--color-accent); font-weight: 700; }
+.price-md { font-size: var(--font-xl); color: var(--color-accent); font-weight: 600; }
+.price-original { font-size: var(--font-sm); color: var(--color-text-muted); text-decoration: line-through; margin-left: var(--space-xs); }
+
+/* 按钮体系 */
+.btn {
+  border-radius: 48rpx;
+  padding: 20rpx 48rpx;
+  font-size: var(--font-lg);
+  text-align: center;
+  border: none;
+  transition: opacity 0.2s;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+.btn:active { opacity: 0.8; }
+.btn-primary {
+  background: var(--color-accent);
+  color: var(--color-white);
+}
+.btn-secondary {
+  background: var(--color-accent-light);
+  color: var(--color-accent);
+}
+.btn-outline {
+  background: transparent;
+  border: 2rpx solid var(--color-border);
+  color: var(--color-text);
+}
+.btn-block { display: flex; width: 100%; }
+.btn-sm { padding: 14rpx 32rpx; font-size: var(--font-md); }
+
+/* 输入框 */
+.input {
+  background: var(--color-bg);
+  border-radius: var(--radius-md);
+  padding: 20rpx var(--space-lg);
+  font-size: var(--font-lg);
+  border: 2rpx solid transparent;
+  transition: border-color 0.2s;
+  width: 100%;
+  box-sizing: border-box;
+}
+.input:focus { border-color: var(--color-accent); }
+
+/* 标签 */
+.tag {
+  background: var(--color-tag-bg);
+  color: var(--color-text-secondary);
+  font-size: var(--font-xs);
+  padding: 6rpx var(--space-sm);
+  border-radius: var(--radius-sm);
+  margin-right: var(--space-xs);
+  margin-bottom: var(--space-xs);
+}
+
+/* 分隔线 */
+.divider {
+  height: 2rpx;
+  background: var(--color-border);
+  margin: var(--space-lg) 0;
+}
+
+/* 空状态 */
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2xl) 0;
+}
+.empty-icon { font-size: 96rpx; margin-bottom: var(--space-lg); opacity: 0.6; }
+.empty-text { color: var(--color-text-muted); font-size: var(--font-lg); margin-bottom: var(--space-xl); }
+
+/* 页面标题 */
+.page-title {
+  font-size: var(--font-2xl);
+  font-weight: 700;
+  padding: var(--space-xl) var(--space-lg) var(--space-lg);
+  color: var(--color-text);
+}
+
+/* 分段标题 */
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--space-lg) var(--space-lg) var(--space-md);
+}
+.section-title { font-size: var(--font-xl); font-weight: 700; color: var(--color-text); }
+.section-more { font-size: var(--font-sm); color: var(--color-text-muted); }
+
+/* 底部安全栏 */
+.safe-bottom {
+  padding-bottom: calc(var(--space-md) + env(safe-area-inset-bottom));
+}
+
+/* 动画 */
+.fade-in { animation: fadeIn 0.3s ease; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10rpx); } to { opacity: 1; transform: translateY(0); } }
+
+/* 骨架屏动画 */
+@keyframes shimmer { 0% { background-position: -200% 0; } 100% { background-position: 200% 0; } }
+.skeleton {
+  background: linear-gradient(90deg, #f0edeb 25%, #e8e4df 50%, #f0edeb 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+  border-radius: var(--radius-sm);
+}
